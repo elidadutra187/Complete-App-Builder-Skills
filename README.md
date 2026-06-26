@@ -1,60 +1,42 @@
 # Complete App Builder Skills
 
-This repository stores reusable Codex skills and project rules for building complete apps from idea to launch.
+Reusable Codex skills for building complete apps with modern UX, accessible frontend, scalable architecture, and production-minded delivery.
+
+This repository is for people who want AI agents to generate apps that feel closer to real products than to generic demos.
+
+## What This Solves
+
+- weak or amateur-looking UI
+- missing design-system discipline
+- inaccessible or noisy interfaces
+- prototype-only architecture
+- under-specified mobile and release workflows
+- fragile AI-generated full stack projects
 
 ## Included Skills
 
-- `skills/complete-app-builder`
-- `skills/design-system-foundation`
-- `skills/frontend-premium-ux`
-- `skills/calm-accessible-ui`
-- `skills/scalable-app-architecture`
+| Skill | Purpose |
+| --- | --- |
+| `complete-app-builder` | Orchestrates full app delivery from idea to release |
+| `design-system-foundation` | Defines tokens, themes, dark mode, and component consistency |
+| `frontend-premium-ux` | Improves responsive UX, states, forms, and interaction quality |
+| `calm-accessible-ui` | Guides low-sensory, accessible, neurodivergent-friendly interfaces |
+| `scalable-app-architecture` | Shapes backend, auth, persistence, and growth-ready architecture |
 
-Use these skills together when creating or evolving:
+## Best For
 
-- full stack apps
 - SaaS products
-- mobile apps
+- CRMs and internal tools
 - marketplaces
-- CRMs
-- automations
-- AI-backed products
-- support and accessibility apps
-- Play Store launches
-- design systems
-- polished frontend UX
-- scalable backend architecture
+- mobile apps
+- AI-backed apps
+- support and accessibility products
+- polished frontend rebuilds
+- architecture upgrades beyond prototype stage
 
-## Skill Map
+## Design And Product Principles
 
-- `complete-app-builder`: orchestrates full app delivery from idea to release
-- `design-system-foundation`: tokens, themes, component consistency, dark mode
-- `frontend-premium-ux`: mobile-first UX, states, forms, polished interactions
-- `calm-accessible-ui`: low-sensory accessibility and neurodivergent-friendly UI
-- `scalable-app-architecture`: backend, auth, persistence, and growth-ready structure
-
-The main skill also keeps focused references:
-
-- `frontend-premium.md`: mobile-first UI, UX quality, accessibility, visual hierarchy
-- `security-owasp.md`: OWASP checks, auth, validation, rate limiting, community safety
-- `backend-enterprise.md`: FastAPI, services, repositories, migrations, PostgreSQL rules
-- `mobile-apps.md`: Flutter, React Native, Expo, Play Store guidance
-- `accessibility-support.md`: neurodivergent, disabled, support-network, SOS, AI safety rules
-
-## Default App Stack
-
-- Frontend Web: Next.js + TypeScript
-- Mobile: Flutter, or Expo React Native when speed matters
-- Backend: FastAPI
-- Database: PostgreSQL
-- Auth: JWT or managed auth
-- Cache: Redis when justified
-- Storage: S3-compatible storage
-- AI: OpenAI or Gemini behind a backend
-- Deploy: Docker + VPS/Nginx or managed cloud
-- Analytics: Firebase/GA4 with consent
-
-## Source Principles Folded Into The Skills
+These skills intentionally fold in practical guidance inspired by:
 
 - Awesome Design Systems
 - Refactoring UI
@@ -64,10 +46,73 @@ The main skill also keeps focused references:
 - Material Design 3
 - Fluent Design
 
-## Local Installation
+## Default Stack Bias
 
-The active local skills are installed under:
+Unless the existing repo or user request dictates otherwise, the skills lean toward:
+
+- frontend web: Next.js + TypeScript
+- mobile: Flutter, or Expo React Native when iteration speed matters more
+- backend: FastAPI
+- database: PostgreSQL
+- auth: JWT or managed auth
+- cache and queues: Redis when justified
+- storage: S3-compatible object storage
+- AI: OpenAI or Gemini through a backend boundary
+- deploy: Docker plus VPS/Nginx or managed cloud
+- analytics: Firebase or GA4 with consent
+
+## Repository Layout
+
+- `skills/complete-app-builder`
+- `skills/design-system-foundation`
+- `skills/frontend-premium-ux`
+- `skills/calm-accessible-ui`
+- `skills/scalable-app-architecture`
+- `engineering-rules.md`
+
+The main `complete-app-builder` skill also includes focused references for frontend, backend, mobile, accessibility, and security concerns.
+
+## Installation
+
+Copy the desired skill folders into your Codex skills directory:
 
 `C:\Users\elida\.codex\skills`
 
-To reuse on another machine, copy the desired folders from `skills/` into that machine's Codex skills folder.
+Example layout:
+
+```text
+~/.codex/skills/
+  complete-app-builder/
+  design-system-foundation/
+  frontend-premium-ux/
+  calm-accessible-ui/
+  scalable-app-architecture/
+```
+
+Restart Codex after installing or updating skills.
+
+## Example Usage
+
+```text
+Use $complete-app-builder to turn this idea into a production-minded app roadmap and implementation plan.
+```
+
+```text
+Use $frontend-premium-ux to redesign this dashboard with better hierarchy, states, and responsive behavior.
+```
+
+```text
+Use $design-system-foundation to create tokens, dark mode, and reusable UI primitives for this app.
+```
+
+```text
+Use $calm-accessible-ui to adapt this app for autistic and neurodivergent adults with low sensory load.
+```
+
+```text
+Use $scalable-app-architecture to define backend boundaries, auth, persistence, and deploy shape for this product.
+```
+
+## Accessibility And Support Focus
+
+This repository is especially useful for support-oriented products, including apps for autistic adults and other neurodivergent users, where sensory load, consent-first sharing, predictable flows, and calm UX matter as much as visual polish.
