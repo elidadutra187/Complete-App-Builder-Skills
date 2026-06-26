@@ -1,0 +1,7 @@
+interface:
+  display_name: "Scalable App Architecture"
+  short_description: "Production architecture beyond prototypes"
+  default_prompt: "Use $scalable-app-architecture to define a scalable backend, data, auth, and deployment architecture for this app."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Design System Foundation"
+  short_description: "Tokens, themes, and UI consistency"
+  default_prompt: "Use $design-system-foundation to define tokens, reusable components, dark mode, and visual consistency for this app."
+
+policy:
+  allow_implicit_invocation: true

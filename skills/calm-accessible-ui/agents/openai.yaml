@@ -1,0 +1,7 @@
+interface:
+  display_name: "Calm Accessible UI"
+  short_description: "Low-sensory and accessibility-first UX"
+  default_prompt: "Use $calm-accessible-ui to design this interface for accessibility, low sensory load, predictable flows, and neurodivergent-friendly UX."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Frontend Premium UX"
+  short_description: "Professional UI, flows, and states"
+  default_prompt: "Use $frontend-premium-ux to upgrade this app screen with modern UX, responsive layout, accessible states, and polished interactions."
+
+policy:
+  allow_implicit_invocation: true

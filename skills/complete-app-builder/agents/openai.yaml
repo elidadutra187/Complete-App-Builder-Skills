@@ -1,0 +1,7 @@
+interface:
+  display_name: "Complete App Builder"
+  short_description: "Full app delivery from UX to release"
+  default_prompt: "Use $complete-app-builder to design and implement a production-minded app with modern UX, accessibility, and scalable architecture."
+
+policy:
+  allow_implicit_invocation: true

@@ -2,11 +2,15 @@
 
 This repository stores reusable Codex skills and project rules for building complete apps from idea to launch.
 
-## Included Skill
+## Included Skills
 
-`skills/complete-app-builder`
+- `skills/complete-app-builder`
+- `skills/design-system-foundation`
+- `skills/frontend-premium-ux`
+- `skills/calm-accessible-ui`
+- `skills/scalable-app-architecture`
 
-Use this skill when creating or evolving:
+Use these skills together when creating or evolving:
 
 - full stack apps
 - SaaS products
@@ -17,10 +21,19 @@ Use this skill when creating or evolving:
 - AI-backed products
 - support and accessibility apps
 - Play Store launches
+- design systems
+- polished frontend UX
+- scalable backend architecture
 
-## Skill Units
+## Skill Map
 
-The skill is split into focused references:
+- `complete-app-builder`: orchestrates full app delivery from idea to release
+- `design-system-foundation`: tokens, themes, component consistency, dark mode
+- `frontend-premium-ux`: mobile-first UX, states, forms, polished interactions
+- `calm-accessible-ui`: low-sensory accessibility and neurodivergent-friendly UI
+- `scalable-app-architecture`: backend, auth, persistence, and growth-ready structure
+
+The main skill also keeps focused references:
 
 - `frontend-premium.md`: mobile-first UI, UX quality, accessibility, visual hierarchy
 - `security-owasp.md`: OWASP checks, auth, validation, rate limiting, community safety
@@ -41,21 +54,20 @@ The skill is split into focused references:
 - Deploy: Docker + VPS/Nginx or managed cloud
 - Analytics: Firebase/GA4 with consent
 
-## External Skill Sources To Review
+## Source Principles Folded Into The Skills
 
-These are recommended sources for future expansion:
-
-- Addy Osmani Agent Skills: https://github.com/addyosmani/agent-skills
-- Kodus Awesome Agent Skills: https://github.com/kodustech/awesome-agent-skills
-- VoltAgent Awesome Skills: https://github.com/VoltAgent/awesome-agent-skills
-- Taste Skill: https://github.com/leonxlnx/taste-skill
-- Awesome AI Coding Prompts: https://github.com/convertscout/awesome-ai-prompts
+- Awesome Design Systems
+- Refactoring UI
+- shadcn/ui
+- Awesome React
+- React Bits
+- Material Design 3
+- Fluent Design
 
 ## Local Installation
 
-The active local skill is installed at:
+The active local skills are installed under:
 
-`C:\Users\elida\.codex\skills\complete-app-builder`
+`C:\Users\elida\.codex\skills`
 
-To reuse on another machine, copy `skills/complete-app-builder` into that machine's Codex skills folder.
-
+To reuse on another machine, copy the desired folders from `skills/` into that machine's Codex skills folder.
