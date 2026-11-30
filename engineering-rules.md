@@ -1,88 +1,26 @@
-# Supportly Engineering Rules
+# Generic project engineering contract
 
-Supportly must be built as a production-minded support product, not a generic demo.
+Define the target user, supported platforms, primary task, data sensitivity,
+source of truth and observable acceptance criteria before choosing a stack.
+Inspect the active repository and its instructions before replacing working
+architecture. A PWA, native app and backend are distinct delivery choices.
 
-## Product Direction
+Use a consistent design system, readable labels, keyboard support, large enough
+targets and predictable states. Validate narrow screens, empty states, failures
+and recovery. Do not invent user research or accessibility certification.
 
-- Initial release: Brazil only.
-- Language: Brazilian Portuguese.
-- Name: Supportly.
-- Initial audience: autistic adults.
-- Expansion audience: neurodivergent people and anyone with emotional, sensory, cognitive, communication, or support needs.
-- Core value: personal support, non-verbal communication, SOS, support network, crisis plan, energy-aware organization, AI assistance, and pattern reports.
+Enforce authentication and tenant-scoped authorization on the server. Validate
+inputs, keep secrets outside Git, sanitize logs and use fictional examples.
+Record intent/outcome for external writes and reconcile ambiguous timeouts.
+Honor revocation, uninstall, opt-out and deletion immediately. Avoid unnecessary
+polling, duplicate API calls, idle jobs and databases added only for a diagram.
 
-## Default Architecture Path
+For sensitive sharing, define consent, retention, export and deletion first.
+AI assistance is optional and bounded: validate its outputs, do not pass private
+context without authorization, and do not represent generated text as verified
+clinical, legal, financial or academic evidence.
 
-Current phase: mobile-first PWA prototype.
-
-Next production path:
-
-- Mobile: Flutter for Android Play Store.
-- Backend: FastAPI.
-- Database: PostgreSQL.
-- Auth: JWT or managed auth.
-- AI: backend-mediated OpenAI/Gemini integration.
-- Analytics: Firebase/GA4 only with consent.
-- Deploy: Docker and VPS/Nginx or managed cloud.
-
-## UX Rules
-
-- Build usable screens first.
-- Keep flows short and calm.
-- Use large touch targets.
-- Avoid noisy animation, visual clutter, and surprise audio.
-- Every support-critical action must be understandable under stress.
-- SOS must stay visible and simple.
-
-## Accessibility Rules
-
-- Use clear labels and readable contrast.
-- Do not rely on color alone.
-- Support low-verbal and non-verbal use.
-- Keep text concise.
-- Avoid time pressure.
-- Provide privacy and sharing control.
-
-## Security And Privacy Rules
-
-Before public launch:
-
-- Complete an OWASP Top 10 pass.
-- Add rate limits to auth, comments, SOS, AI, and public forms.
-- Validate inputs on backend and frontend.
-- Keep secrets out of frontend code.
-- Avoid logging health, emotional, location, contact, or AI prompt data.
-- Add user data export and deletion paths.
-- Add privacy policy, terms, and Play Store Data Safety content.
-
-## Community Rules
-
-The forum can exist in prototype mode locally, but public community release requires:
-
-- Accounts or pseudonymous identities.
-- Reporting.
-- Blocking.
-- Moderation queue.
-- Abuse rate limits.
-- Content deletion.
-- Clear community guidelines.
-- Crisis and emergency disclaimer.
-
-## AI Rules
-
-- AI is auxiliary, not clinical.
-- Never present AI as diagnosis, therapy, or emergency service.
-- AI suggestions must prefer the user's own profile, crisis plan, and saved strategies.
-- AI must not share sensitive data with support network without explicit user action.
-
-## Release Rules
-
-Before Play Store Brazil production:
-
-- Closed test with Brazilian users.
-- Content rating.
-- Privacy policy URL.
-- Terms URL.
-- Data Safety form.
-- Screenshots in Portuguese.
-- Location permission only when SOS location sharing is implemented and explained.
+Test boundaries appropriate to the change, inspect the diff and provide actual
+verification evidence. Preserve current commercial terms and customer records.
+Use isolated branches for risky changes and a tested rollback before deployment.
+No local test alone certifies production OAuth or a marketplace submission.
