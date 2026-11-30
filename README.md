@@ -76,7 +76,7 @@ The main `complete-app-builder` skill also includes focused references for front
 
 Copy the desired skill folders into your Codex skills directory:
 
-`C:\Users\elida\.codex\skills`
+`$CODEX_HOME/skills` (the skills directory configured for your Codex environment)
 
 Example layout:
 
@@ -116,3 +116,23 @@ Use $scalable-app-architecture to define backend boundaries, auth, persistence, 
 ## Accessibility And Support Focus
 
 This repository is especially useful for support-oriented products, including apps for autistic adults and other neurodivergent users, where sensory load, consent-first sharing, predictable flows, and calm UX matter as much as visual polish.
+
+## Evidence-based example
+
+The [Growth dashboard brief](examples/growth-dashboard-brief.md) applies the five
+skills to a real public analytics project using fictional data. It links actual
+implementation and verification evidence while clearly separating that reference
+from the suggested skill exercise. No claim that a prompt alone guarantees a
+production-ready application is made.
+
+## Authorship and scope
+
+Maintained and curated by Élida Dutra. [Attribution](ATTRIBUTION.md) records
+design references and distinguishes this original instruction text from external
+frameworks, trademarks and publications. [MIT](LICENSE) applies to this
+repository's original curation, not to the referenced books or third-party code.
+
+`engineering-rules.md` is a generic project contract. Historical versions had a
+high-level Supportly prototype brief; they contain no production implementation
+or participant records and must not be treated as current product specifications.
+The commercial Supportly repository remains separate and private.
