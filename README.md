@@ -4,6 +4,12 @@ Reusable Codex skills for building complete apps with modern UX, accessible fron
 
 This repository is for people who want AI agents to generate apps that feel closer to real products than to generic demos.
 
+## Product example
+
+Start with the [Growth dashboard brief](examples/growth-dashboard-brief.md) and compare it with [the public Growth Metrics Toolkit](https://github.com/elidadutra187/growth-metrics-toolkit). The brief illustrates how the skill set separates product scope, design, accessibility and implementation verification. See also [engineering notes on bounded AI workflows](https://github.com/elidadutra187/elidadutra187/blob/main/engineering-notes.md).
+
+**Verification evidence** (18 December 2026): [Skill documentation — passed in verified run](https://github.com/elidadutra187/Complete-App-Builder-Skills/actions/runs/46428302207). This links a completed historical check, not a promise of current or production test coverage. [Current workflow runs](https://github.com/elidadutra187/Complete-App-Builder-Skills/actions).
+
 ## What This Solves
 
 - weak or amateur-looking UI
