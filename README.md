@@ -1,5 +1,8 @@
 # Complete App Builder Skills
 
+[![Skill documentation](https://github.com/elidadutra187/Complete-App-Builder-Skills/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/elidadutra187/Complete-App-Builder-Skills/actions/workflows/docs.yml)
+
+
 Reusable Codex skills for building complete apps with modern UX, accessible frontend, scalable architecture, and production-minded delivery.
 
 This repository is for people who want AI agents to generate apps that feel closer to real products than to generic demos.
