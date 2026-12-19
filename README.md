@@ -1,3 +1,5 @@
+![Complete App Builder Skills](profile-cover.svg)
+
 # Complete App Builder Skills
 
 [![Skill documentation](https://github.com/elidadutra187/Complete-App-Builder-Skills/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/elidadutra187/Complete-App-Builder-Skills/actions/workflows/docs.yml)
